@@ -76,6 +76,7 @@ const FACES = ["🐶","🐷","🐰","🐱","🦊","🐧","🐼","🐥","🦝","�
 const $ = id => document.getElementById(id);
 const params = new URLSearchParams(location.search);
 if (params.get("room")) $("roomcode").value = params.get("room");
+if (params.get("name")) $("nick").value = params.get("name");
 $("nick").value = localStorage.getItem("vr-nick") || "";
 
 let peer=null, myStream=null, myNick="", roomCode="", muted=false;
@@ -253,6 +254,7 @@ function sendChat(){
 }
 $("send").onclick=sendChat;
 $("msg").addEventListener("keydown",e=>{ if(e.key==="Enter") sendChat(); });
+if (params.get("room") && params.get("name")) setStatus("已預填暱稱和房間，按「進入語音房」就好 🎙️");
 </script>
 </body>
 </html>
