@@ -47,6 +47,8 @@
     <input id="nick" maxlength="20" placeholder="例如：玩玩具狗">
     <label for="roomcode">房間代碼（大家打一樣就進同一間）</label>
     <input id="roomcode" maxlength="30" placeholder="例如：qiuqiu">
+    <label for="roompass">房主密碼（特別房才需要，沒密碼就是一般成員）</label>
+    <input id="roompass" maxlength="40" placeholder="一般房間留空就好">
     <div class="row">
       <button id="join">🎙️ 進入語音房</button>
       <button id="random" class="secondary">🎲 隨機代碼</button>
@@ -81,11 +83,18 @@ const $ = id => document.getElementById(id);
 const params = new URLSearchParams(location.search);
 if (params.get("room")) $("roomcode").value = params.get("room");
 if (params.get("name")) $("nick").value = params.get("name");
+if (params.get("pass")) $("roompass").value = params.get("pass");
 if (!params.get("name")) $("nick").value = localStorage.getItem("vr-nick") || "";
 
 let peer=null, hostPeer=null, myStream=null, myNick="", roomCode="", muted=false, isHost=false;
 const peers = new Map(); // peerId -> {nick, conn, call, audio}
-const hostId = () => "qiuqiu-voice-" + roomCode + "-host";
+const SPECIAL_ROOMS = ["room01","room02","room03","room04","room05","room06","room07","room08","room09","room10"];
+let roomPass = "";
+function hashStr(str){ let h=5381; for(const c of str) h=((h<<5)+h+c.charCodeAt(0))>>>0; return h.toString(36); }
+const isSpecial = () => SPECIAL_ROOMS.includes(roomCode);
+const hostId = () => isSpecial()
+  ? "qiuqiu-voice-" + roomCode + "-" + hashStr(roomPass) + "-host"
+  : "qiuqiu-voice-" + roomCode + "-host";
 
 function faceFor(name){ let h=0; for(const c of name) h=(h*31+c.charCodeAt(0))>>>0; return FACES[h%FACES.length]; }
 function setStatus(t){ $("status").textContent=t; }
@@ -132,7 +141,7 @@ function cleanupPeer(id){
 
 // host 不在了就推舉：ID 最小的人註冊 host 固定 ID
 function maybeBecomeHost(){
-  if(isHost) return;
+  if(isHost || isSpecial()) return;
   const hostAlive = [...peers.values()].some(p=>p.isHost);
   if(hostAlive) return;
   const ids=[peer.id, ...peers.keys()].sort();
@@ -217,6 +226,7 @@ function connectTo(id){
 async function join(){
   myNick=$("nick").value.trim()||"小柴";
   roomCode=$("roomcode").value.trim().toLowerCase().replace(/[^a-z0-9-]/g,"");
+  roomPass=$("roompass").value.trim();
   if(!roomCode){ setStatus("請先打房間代碼，或按隨機代碼"); return; }
   localStorage.setItem("vr-nick",myNick);
   setStatus("正在要麥克風權限…");
@@ -251,6 +261,11 @@ function findRoom(){
   const timer=setTimeout(()=>{
     if(answered) return;
     try{probe.close()}catch(e){}
+    if(isSpecial() && !roomPass){
+      sysMsg("這是特別房，房主還沒進來；等房主進房後重新整理，或請房主給你帶密碼的連結");
+      setTimeout(findRoom, 8000);
+      return;
+    }
     registerHost();
   },2500);
   probe.on("open", ()=>{
