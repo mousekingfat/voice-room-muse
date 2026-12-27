@@ -72,6 +72,10 @@
   </section>
 </main>
 <script>
+// 房間模型：每個人用隨機 ID 進來，先試著連房間 host（固定 ID）。
+// 連不上 host 的人自己註冊成 host。host 只負責給名單，之後每個人
+// 兩兩直連（mesh）。host 離開時，剩下的人自動推舉新 host 註冊固定 ID，
+// 新人永遠找得到房間。
 const FACES = ["🐶","🐷","🐰","🐱","🦊","🐧","🐼","🐥","🦝","🐻"];
 const $ = id => document.getElementById(id);
 const params = new URLSearchParams(location.search);
@@ -79,8 +83,9 @@ if (params.get("room")) $("roomcode").value = params.get("room");
 if (params.get("name")) $("nick").value = params.get("name");
 if (!params.get("name")) $("nick").value = localStorage.getItem("vr-nick") || "";
 
-let peer=null, myStream=null, myNick="", roomCode="", muted=false;
-const peers = new Map(); // peerId -> {nick, conn, call, el, audio}
+let peer=null, hostPeer=null, myStream=null, myNick="", roomCode="", muted=false, isHost=false;
+const peers = new Map(); // peerId -> {nick, conn, call, audio}
+const hostId = () => "qiuqiu-voice-" + roomCode + "-host";
 
 function faceFor(name){ let h=0; for(const c of name) h=(h*31+c.charCodeAt(0))>>>0; return FACES[h%FACES.length]; }
 function setStatus(t){ $("status").textContent=t; }
@@ -97,6 +102,7 @@ function addTile(id,nick,isMe){
   $("grid").appendChild(el); return el;
 }
 function removeTile(id){ const el=$("tile-"+CSS.escape(id)); if(el) el.remove(); }
+function setTileState(id,text){ const el=$("tile-"+CSS.escape(id)); if(el) el.querySelector(".state").textContent=text; }
 
 function watchSpeaking(stream, tile){
   try{
@@ -121,26 +127,60 @@ function cleanupPeer(id){
   try{p.call&&p.call.close()}catch(e){}
   if(p.audio) p.audio.remove();
   removeTile(id); peers.delete(id);
+  maybeBecomeHost();
+}
+
+// host 不在了就推舉：ID 最小的人註冊 host 固定 ID
+function maybeBecomeHost(){
+  if(isHost) return;
+  const hostAlive = [...peers.values()].some(p=>p.isHost);
+  if(hostAlive) return;
+  const ids=[peer.id, ...peers.keys()].sort();
+  if(ids[0]===peer.id) registerHost();
+}
+
+function registerHost(){
+  if(isHost || hostPeer) return;
+  hostPeer=new Peer(hostId(),{config:{iceServers:[{urls:"stun:stun.l.google.com:19302"}]}});
+  hostPeer.on("open", ()=>{
+    isHost=true;
+    sysMsg("你是房間的接待員，朋友用同一個代碼就能找到你 🐾");
+  });
+  hostPeer.on("connection", conn=>{
+    // 新人先連 host 拿名單；把他介紹給所有人，也把名單給他
+    conn.on("open", ()=>{
+      const roster=[{id:peer.id,nick:myNick}, ...[...peers.entries()].filter(([,p])=>p.nick).map(([id,p])=>({id,nick:p.nick}))];
+      conn.send({type:"roster", peers:roster});
+    });
+    conn.on("data", data=>{
+      if(data.type==="hello"){
+        for(const p of peers.values()){ try{p.conn&&p.conn.send({type:"newcomer",id:data.id,nick:data.nick})}catch(e){} }
+      }
+    });
+  });
+  hostPeer.on("error", e=>{
+    if(e.type==="unavailable-id"){ hostPeer=null; /* 已經有人當 host 了 */ }
+    console.warn(e);
+  });
 }
 
 function setupConn(conn){
   const id=conn.peer;
   if(!peers.has(id)) peers.set(id,{});
-  peers.get(id).conn=conn;
+  const p=peers.get(id);
+  if(p.conn && p.conn.open) { try{conn.close()}catch(e){} return; }
+  p.conn=conn;
   conn.on("data", data=>{
     if(data.type==="hello"){
-      const p=peers.get(id); p.nick=data.nick;
+      const first=!p.nick;
+      p.nick=data.nick; p.isHost=!!data.isHost;
       const tile=addTile(id,data.nick,false);
-      tile.querySelector(".state").textContent="已連線";
-      sysMsg(data.nick+" 進來了 🎉");
-      // tell them who else is here so they can connect to everyone
-      const others=[...peers.entries()].filter(([pid,p])=>pid!==id&&p.nick).map(([pid,p])=>({id:pid,nick:p.nick}));
-      conn.send({type:"roster", peers:others});
+      setTileState(id, p.audio?"已連線":"連線中…");
+      if(p.audio) watchSpeaking(p.audio.srcObject,tile);
+      if(first) sysMsg(data.nick+" 進來了 🎉");
     }
-    if(data.type==="roster"){
-      for(const o of data.peers){ if(o.id!==peer.id && !peers.has(o.id)) connectTo(o.id); }
-    }
-    if(data.type==="chat") chatMsg(peers.get(id)?.nick||"朋友", data.text);
+    if(data.type==="chat") chatMsg(p.nick||"朋友", data.text);
+    if(data.type==="newcomer" && data.id!==peer.id) connectTo(data.id);
   });
   conn.on("close", ()=>cleanupPeer(id));
   conn.on("error", ()=>cleanupPeer(id));
@@ -149,12 +189,15 @@ function setupConn(conn){
 function setupCall(call){
   const id=call.peer;
   if(!peers.has(id)) peers.set(id,{});
-  peers.get(id).call=call;
+  const p=peers.get(id);
+  p.call=call;
   call.on("stream", stream=>{
-    const p=peers.get(id);
     if(p.audio) p.audio.remove();
-    const audio=document.createElement("audio"); audio.autoplay=true; audio.playsInline=true; audio.srcObject=stream; audio.play().catch(()=>{});
+    const audio=document.createElement("audio");
+    audio.autoplay=true; audio.playsInline=true; audio.srcObject=stream;
     document.body.appendChild(audio); p.audio=audio;
+    audio.play().catch(()=>{});
+    setTileState(id,"已連線");
     const tile=$("tile-"+CSS.escape(id));
     if(tile) watchSpeaking(stream,tile);
   });
@@ -166,10 +209,9 @@ function connectTo(id){
   if(id===peer.id || peers.has(id)) return;
   peers.set(id,{});
   const conn=peer.connect(id,{reliable:true});
-  conn.on("open", ()=>conn.send({type:"hello",nick:myNick}));
+  conn.on("open", ()=>conn.send({type:"hello",nick:myNick,isHost}));
   setupConn(conn);
-  const call=peer.call(id,myStream);
-  setupCall(call);
+  setupCall(peer.call(id,myStream));
 }
 
 async function join(){
@@ -185,7 +227,6 @@ async function join(){
     return;
   }
   setStatus("連線中…");
-  const hostId="qiuqiu-voice-"+roomCode+"-host";
   peer=new Peer(undefined,{config:{iceServers:[{urls:"stun:stun.l.google.com:19302"}]}});
   peer.on("open", myId=>{
     $("lobby").style.display="none"; $("room").style.display="block";
@@ -193,45 +234,35 @@ async function join(){
     const myTile=addTile(myId,myNick,true);
     watchSpeaking(myStream,myTile);
     sysMsg("你進來了，把邀請連結分享給朋友吧 🐾");
-    // try to find the room host; if nobody answers, become the host
-    let found=false;
-    const probe=peer.connect(hostId,{reliable:true});
-    const timer=setTimeout(()=>{
-      if(found) return;
-      try{probe.close()}catch(e){}
-      becomeHost(hostId,myId);
-    },2500);
-    probe.on("open",()=>{
-      found=true; clearTimeout(timer);
-      peers.set(hostId,{conn:probe});
-      setupConn(probe);
-      probe.send({type:"hello",nick:myNick});
-      setupCall(peer.call(hostId,myStream));
-      setTimeout(()=>{ const p=peers.get(hostId); if(p && !p.audio){ setupCall(peer.call(hostId,myStream)); } },4000);
-    });
-    probe.on("error",()=>{});
+    findRoom();
   });
-  peer.on("connection", conn=>setupConn(conn));
+  peer.on("connection", conn=>{
+    setupConn(conn);
+    conn.on("open", ()=>conn.send({type:"hello",nick:myNick,isHost}));
+  });
   peer.on("call", call=>{ call.answer(myStream); setupCall(call); });
-  peer.on("error", e=>{ console.warn(e); });
+  peer.on("error", e=>console.warn(e));
 }
 
-function becomeHost(hostId,myId){
-  // register the well-known host id so others can find the room;
-  // keep the original peer alive until the host id is secured
-  const hostPeer=new Peer(hostId,{config:{iceServers:[{urls:"stun:stun.l.google.com:19302"}]}});
-  hostPeer.on("open", ()=>{
-    peer=hostPeer;
-    sysMsg("你是第一個進房的人，朋友用同一個代碼就能找到你");
-    const tile=$("tile-"+CSS.escape(myId));
-    if(tile){ tile.id="tile-"+CSS.escape(hostId); }
+function findRoom(){
+  // 先問 host 要名單；2.5 秒沒回應就自己當 host
+  let answered=false;
+  const probe=peer.connect(hostId(),{reliable:true});
+  const timer=setTimeout(()=>{
+    if(answered) return;
+    try{probe.close()}catch(e){}
+    registerHost();
+  },2500);
+  probe.on("open", ()=>{
+    probe.send({type:"hello",id:peer.id,nick:myNick});
   });
-  hostPeer.on("connection", conn=>setupConn(conn));
-  hostPeer.on("call", call=>{ call.answer(myStream); setupCall(call); });
-  hostPeer.on("error", e=>{
-    if(e.type==="unavailable-id"){ sysMsg("房間剛好有人先進了，重新整理再試一次"); }
-    console.warn(e);
+  probe.on("data", data=>{
+    if(data.type!=="roster") return;
+    answered=true; clearTimeout(timer);
+    for(const o of data.peers){ if(o.id!==peer.id) connectTo(o.id); }
+    try{probe.close()}catch(e){}
   });
+  probe.on("error", ()=>{});
 }
 
 $("join").onclick=join;
