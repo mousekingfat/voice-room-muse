@@ -1,0 +1,2959 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-27T14:45:00Z",
+  "categories": [
+    {
+      "id": "chinese",
+      "label": "中文金曲"
+    },
+    {
+      "id": "mandopop",
+      "label": "華語流行"
+    },
+    {
+      "id": "gufeng",
+      "label": "古風"
+    },
+    {
+      "id": "english",
+      "label": "英文金曲"
+    },
+    {
+      "id": "anime_game",
+      "label": "遊戲・動畫"
+    },
+    {
+      "id": "movie",
+      "label": "電影配樂"
+    },
+    {
+      "id": "christmas",
+      "label": "聖誕經典"
+    },
+    {
+      "id": "friend",
+      "label": "朋友推薦"
+    }
+  ],
+  "songs": [
+    {
+      "id": "song-eOtATMfvfg8",
+      "title": "月亮代表我的心",
+      "artist": "鄧麗君",
+      "originalArtist": null,
+      "category": "chinese",
+      "youtubeId": "eOtATMfvfg8",
+      "watchUrl": "https://www.youtube.com/watch?v=eOtATMfvfg8",
+      "year": 1977,
+      "note": "月亮一出來，就想輕輕跟著哼。",
+      "tags": [
+        "chinese"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-KrAc3uKfgQs",
+      "title": "甜蜜蜜",
+      "artist": "鄧麗君",
+      "originalArtist": null,
+      "category": "chinese",
+      "youtubeId": "KrAc3uKfgQs",
+      "watchUrl": "https://www.youtube.com/watch?v=KrAc3uKfgQs",
+      "year": 1979,
+      "note": "笑得甜蜜蜜，好像花兒開在春風裡。",
+      "tags": [
+        "chinese"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-YbVxjj9cnHM",
+      "title": "橄欖樹",
+      "artist": "齊豫",
+      "originalArtist": null,
+      "category": "chinese",
+      "youtubeId": "YbVxjj9cnHM",
+      "watchUrl": "https://www.youtube.com/watch?v=YbVxjj9cnHM",
+      "year": 1979,
+      "note": "三毛的詞、李泰祥的曲，流浪也要浪漫。",
+      "tags": [
+        "chinese"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-8OTar5SNpYw",
+      "title": "童年",
+      "artist": "羅大佑",
+      "originalArtist": null,
+      "category": "chinese",
+      "youtubeId": "8OTar5SNpYw",
+      "watchUrl": "https://www.youtube.com/watch?v=8OTar5SNpYw",
+      "year": 1982,
+      "note": "池塘邊的榕樹上，知了在聲聲叫著夏天。",
+      "tags": [
+        "chinese"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-IUOp_04RJyc",
+      "title": "酒矸倘賣無",
+      "artist": "蘇芮",
+      "originalArtist": null,
+      "category": "chinese",
+      "youtubeId": "IUOp_04RJyc",
+      "watchUrl": "https://www.youtube.com/watch?v=IUOp_04RJyc",
+      "year": 1983,
+      "note": "電影《搭錯車》主題曲，聽一次鼻酸一次。",
+      "tags": [
+        "chinese"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-S9xPelL3-iw",
+      "title": "一剪梅",
+      "artist": "費玉清",
+      "originalArtist": null,
+      "category": "chinese",
+      "youtubeId": "S9xPelL3-iw",
+      "watchUrl": "https://www.youtube.com/watch?v=S9xPelL3-iw",
+      "year": 1983,
+      "note": "雪花飄飄、北風蕭蕭，小哥的招牌。",
+      "tags": [
+        "chinese"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-s6T4DXRKYHM",
+      "title": "明天會更好",
+      "artist": "群星",
+      "originalArtist": null,
+      "category": "chinese",
+      "youtubeId": "s6T4DXRKYHM",
+      "watchUrl": "https://www.youtube.com/watch?v=s6T4DXRKYHM",
+      "year": 1985,
+      "note": "60 位歌手一起唱，唱出你的熱情。",
+      "tags": [
+        "chinese"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-lTxZmhAoSGU",
+      "title": "我的未來不是夢",
+      "artist": "張雨生",
+      "originalArtist": null,
+      "category": "chinese",
+      "youtubeId": "lTxZmhAoSGU",
+      "watchUrl": "https://www.youtube.com/watch?v=lTxZmhAoSGU",
+      "year": 1988,
+      "note": "黑松沙士廣告曲，清亮高亢一炮而紅。",
+      "tags": [
+        "chinese"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-YkgkThdzX-8",
+      "title": "Imagine",
+      "artist": "John Lennon",
+      "originalArtist": null,
+      "category": "english",
+      "youtubeId": "YkgkThdzX-8",
+      "watchUrl": "https://www.youtube.com/watch?v=YkgkThdzX-8",
+      "year": 1971,
+      "note": "白色鋼琴前，唱一個和平的夢。",
+      "tags": [
+        "english"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-xFrGuyw1V8s",
+      "title": "Dancing Queen",
+      "artist": "ABBA",
+      "originalArtist": null,
+      "category": "english",
+      "youtubeId": "xFrGuyw1V8s",
+      "watchUrl": "https://www.youtube.com/watch?v=xFrGuyw1V8s",
+      "year": 1976,
+      "note": "迪斯可舞池的女王，忍不住跟著搖。",
+      "tags": [
+        "english"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-09839DpTctU",
+      "title": "Hotel California",
+      "artist": "Eagles",
+      "originalArtist": null,
+      "category": "english",
+      "youtubeId": "09839DpTctU",
+      "watchUrl": "https://www.youtube.com/watch?v=09839DpTctU",
+      "year": 1976,
+      "note": "1977 年現場版，吉他尾奏聽到出神。",
+      "tags": [
+        "english"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-fNFzfwLM72c",
+      "title": "Stayin' Alive",
+      "artist": "Bee Gees",
+      "originalArtist": null,
+      "category": "english",
+      "youtubeId": "fNFzfwLM72c",
+      "watchUrl": "https://www.youtube.com/watch?v=fNFzfwLM72c",
+      "year": 1977,
+      "note": "《週末夜狂熱》的走路節奏。",
+      "tags": [
+        "english"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-Zi_XLOBDo_Y",
+      "title": "Billie Jean",
+      "artist": "Michael Jackson",
+      "originalArtist": null,
+      "category": "english",
+      "youtubeId": "Zi_XLOBDo_Y",
+      "watchUrl": "https://www.youtube.com/watch?v=Zi_XLOBDo_Y",
+      "year": 1983,
+      "note": "踩到哪裡，哪裡的地板就亮起來。",
+      "tags": [
+        "english"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-izGwDsrQ1eQ",
+      "title": "Careless Whisper",
+      "artist": "George Michael",
+      "originalArtist": null,
+      "category": "english",
+      "youtubeId": "izGwDsrQ1eQ",
+      "watchUrl": "https://www.youtube.com/watch?v=izGwDsrQ1eQ",
+      "year": 1984,
+      "note": "薩克斯風一響，整個八零年代都回來了。",
+      "tags": [
+        "english"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-djV11Xbc914",
+      "title": "Take On Me",
+      "artist": "a-ha",
+      "originalArtist": null,
+      "category": "english",
+      "youtubeId": "djV11Xbc914",
+      "watchUrl": "https://www.youtube.com/watch?v=djV11Xbc914",
+      "year": 1985,
+      "note": "鉛筆素描動畫 MV，經典中的經典。",
+      "tags": [
+        "english"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-dQw4w9WgXcQ",
+      "title": "Never Gonna Give You Up",
+      "artist": "Rick Astley",
+      "originalArtist": null,
+      "category": "english",
+      "youtubeId": "dQw4w9WgXcQ",
+      "watchUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+      "year": 1987,
+      "note": "小心，這首是著名的 Rickroll 本人。",
+      "tags": [
+        "english"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-GHZ2wdMu-8Y",
+      "title": "ドラえもんのうた（哆啦A夢之歌）",
+      "artist": "大杉久美子《哆啦A夢》OP",
+      "originalArtist": null,
+      "category": "anime_game",
+      "youtubeId": "GHZ2wdMu-8Y",
+      "watchUrl": "https://www.youtube.com/watch?v=GHZ2wdMu-8Y",
+      "year": 1979,
+      "note": "片頭曲。こんなこといいな、できたらいいな。",
+      "tags": [
+        "anime_game"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-ssyPGZhu82Q",
+      "title": "青い空はポケットさ（藍色的天空是口袋喲）",
+      "artist": "大杉久美子《哆啦A夢》ED",
+      "originalArtist": null,
+      "category": "anime_game",
+      "youtubeId": "ssyPGZhu82Q",
+      "watchUrl": "https://www.youtube.com/watch?v=ssyPGZhu82Q",
+      "year": 1979,
+      "note": "片尾曲。藍色的天空是口袋，裝滿幸福的口袋。",
+      "tags": [
+        "anime_game"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-H6JNfqlek2w",
+      "title": "地上主題曲 Ground Theme",
+      "artist": "近藤浩治《超級瑪利歐兄弟》",
+      "originalArtist": null,
+      "category": "anime_game",
+      "youtubeId": "H6JNfqlek2w",
+      "watchUrl": "https://www.youtube.com/watch?v=H6JNfqlek2w",
+      "year": 1985,
+      "note": "世界 1-1 一開場，腳就想跟著跳。",
+      "tags": [
+        "anime_game"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-lpEzYEoV9qY",
+      "title": "地上主題曲 Overworld Theme",
+      "artist": "近藤浩治《薩爾達傳說》",
+      "originalArtist": null,
+      "category": "anime_game",
+      "youtubeId": "lpEzYEoV9qY",
+      "watchUrl": "https://www.youtube.com/watch?v=lpEzYEoV9qY",
+      "year": 1986,
+      "note": "拿起劍，冒險就從這段旋律開始。",
+      "tags": [
+        "anime_game"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-jLUDMrmjgjQ",
+      "title": "序曲 Overture",
+      "artist": "すぎやまこういち《勇者鬥惡龍》",
+      "originalArtist": null,
+      "category": "anime_game",
+      "youtubeId": "jLUDMrmjgjQ",
+      "watchUrl": "https://www.youtube.com/watch?v=jLUDMrmjgjQ",
+      "year": 1986,
+      "note": "管弦樂走進遊戲世界的起點。",
+      "tags": [
+        "anime_game"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-6-WKZzsuqkc",
+      "title": "魔訶不思議アドベンチャー！",
+      "artist": "高橋洋樹《七龍珠》OP",
+      "originalArtist": null,
+      "category": "anime_game",
+      "youtubeId": "6-WKZzsuqkc",
+      "watchUrl": "https://www.youtube.com/watch?v=6-WKZzsuqkc",
+      "year": 1986,
+      "note": "つかもうぜ！一起去找龍珠。",
+      "tags": [
+        "anime_game"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-9ENe0FsMvqo",
+      "title": "ペガサス幻想（Pegasus Fantasy）",
+      "artist": "MAKE-UP《聖鬥士星矢》OP",
+      "originalArtist": null,
+      "category": "anime_game",
+      "youtubeId": "9ENe0FsMvqo",
+      "watchUrl": "https://www.youtube.com/watch?v=9ENe0FsMvqo",
+      "year": 1986,
+      "note": "片頭曲。燃燒吧小宇宙，東映官方 OP 映像。",
+      "tags": [
+        "anime_game"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-NxJSH7At8eU",
+      "title": "永遠ブルー（Blue Forever）",
+      "artist": "MAKE-UP《聖鬥士星矢》ED",
+      "originalArtist": null,
+      "category": "anime_game",
+      "youtubeId": "NxJSH7At8eU",
+      "watchUrl": "https://www.youtube.com/watch?v=NxJSH7At8eU",
+      "year": 1986,
+      "note": "片尾曲。閃爍的星座在呼喚你，東映官方 ED 映像。",
+      "tags": [
+        "anime_game"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-pbkHP3ortJ0",
+      "title": "君をのせて（伴隨著你）",
+      "artist": "井上あずみ《天空之城》",
+      "originalArtist": null,
+      "category": "anime_game",
+      "youtubeId": "pbkHP3ortJ0",
+      "watchUrl": "https://www.youtube.com/watch?v=pbkHP3ortJ0",
+      "year": 1986,
+      "note": "久石譲的旋律，拉普達在雲端等你。",
+      "tags": [
+        "anime_game"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-r107W1YXrSM",
+      "title": "Get Wild",
+      "artist": "TM NETWORK《城市獵人》ED",
+      "originalArtist": null,
+      "category": "anime_game",
+      "youtubeId": "r107W1YXrSM",
+      "watchUrl": "https://www.youtube.com/watch?v=r107W1YXrSM",
+      "year": 1987,
+      "note": "小室哲哉的合成器，夜晚的城市疾走感。",
+      "tags": [
+        "anime_game"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-hFqnjW6s9lU",
+      "title": "じゃじゃ馬にさせないで",
+      "artist": "西尾えつ子《亂馬1/2》OP",
+      "originalArtist": null,
+      "category": "anime_game",
+      "youtubeId": "hFqnjW6s9lU",
+      "watchUrl": "https://www.youtube.com/watch?v=hFqnjW6s9lU",
+      "year": 1989,
+      "note": "片頭曲。別讓我變成潑婦，小茜的心聲全寫在歌裡。",
+      "tags": [
+        "anime_game"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-Lnexd0r_DF4",
+      "title": "プラトニックつらぬいて",
+      "artist": "坂上香織《亂馬1/2》ED",
+      "originalArtist": null,
+      "category": "anime_game",
+      "youtubeId": "Lnexd0r_DF4",
+      "watchUrl": "https://www.youtube.com/watch?v=Lnexd0r_DF4",
+      "year": 1989,
+      "note": "片尾曲。貫徹柏拉圖式的約定，海邊的夕陽好溫柔。",
+      "tags": [
+        "anime_game"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song--0reC2L0eqA",
+      "title": "I'll Come",
+      "artist": "G-GRIP《閃電霹靂車》OP",
+      "originalArtist": null,
+      "category": "anime_game",
+      "youtubeId": "-0reC2L0eqA",
+      "watchUrl": "https://www.youtube.com/watch?v=-0reC2L0eqA",
+      "year": 1991,
+      "note": "片頭曲。阿斯拉，啟動！風見隼人的賽道開始了。",
+      "tags": [
+        "anime_game"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-mjxVNHLVwd0",
+      "title": "Winners",
+      "artist": "G-GRIP《閃電霹靂車》ED",
+      "originalArtist": null,
+      "category": "anime_game",
+      "youtubeId": "mjxVNHLVwd0",
+      "watchUrl": "https://www.youtube.com/watch?v=mjxVNHLVwd0",
+      "year": 1991,
+      "note": "片尾曲。電子鋼琴前奏一響，雞皮疙瘩就起來了。",
+      "tags": [
+        "anime_game"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-ZgGKst0l8As",
+      "title": "ゆずれない願い（無法割捨的祈願）",
+      "artist": "田村直美《魔法騎士雷阿斯》OP",
+      "originalArtist": null,
+      "category": "anime_game",
+      "youtubeId": "ZgGKst0l8As",
+      "watchUrl": "https://www.youtube.com/watch?v=ZgGKst0l8As",
+      "year": 1994,
+      "note": "片頭曲。朝著不會停止的未來，緊抱無法割捨的祈願。",
+      "tags": [
+        "anime_game"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-F9IN0JYE5UM",
+      "title": "明日への勇気（明日的勇氣）",
+      "artist": "吉成圭子《魔法騎士雷阿斯》ED",
+      "originalArtist": null,
+      "category": "anime_game",
+      "youtubeId": "F9IN0JYE5UM",
+      "watchUrl": "https://www.youtube.com/watch?v=F9IN0JYE5UM",
+      "year": 1994,
+      "note": "片尾曲。把悲傷換成明日的勇氣，踩下踏板向前衝。",
+      "tags": [
+        "anime_game"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-Vw-3_Q3RVqs",
+      "title": "何日君再來",
+      "artist": "鄧麗君",
+      "originalArtist": null,
+      "category": "chinese",
+      "youtubeId": "Vw-3_Q3RVqs",
+      "watchUrl": "https://www.youtube.com/watch?v=Vw-3_Q3RVqs",
+      "year": 1978,
+      "note": "好花不常開，好景不常在，鄧麗君的經典老歌。",
+      "tags": [
+        "chinese"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-gVVVWCO-5ps",
+      "title": "流水年華",
+      "artist": "鳳飛飛",
+      "originalArtist": null,
+      "category": "chinese",
+      "youtubeId": "gVVVWCO-5ps",
+      "watchUrl": "https://www.youtube.com/watch?v=gVVVWCO-5ps",
+      "year": 1978,
+      "note": "改編自日本歌《あなただけを》，帽子歌后唱歲月流轉。",
+      "tags": [
+        "chinese"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-PyMq8hAUSpY",
+      "title": "大約在冬季",
+      "artist": "齊秦",
+      "originalArtist": null,
+      "category": "chinese",
+      "youtubeId": "PyMq8hAUSpY",
+      "watchUrl": "https://www.youtube.com/watch?v=PyMq8hAUSpY",
+      "year": 1987,
+      "note": "沒有你的日子裡，我會更加珍惜自己。",
+      "tags": [
+        "chinese"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-U8kWaPkJRsI",
+      "title": "一場遊戲一場夢",
+      "artist": "王傑",
+      "originalArtist": null,
+      "category": "chinese",
+      "youtubeId": "U8kWaPkJRsI",
+      "watchUrl": "https://www.youtube.com/watch?v=U8kWaPkJRsI",
+      "year": 1987,
+      "note": "不要把殘缺的愛留在這裡，王傑的成名代表作。",
+      "tags": [
+        "chinese"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-nku5zFMZAdU",
+      "title": "夢醒時分",
+      "artist": "陳淑樺",
+      "originalArtist": null,
+      "category": "chinese",
+      "youtubeId": "nku5zFMZAdU",
+      "watchUrl": "https://www.youtube.com/watch?v=nku5zFMZAdU",
+      "year": 1989,
+      "note": "李宗盛的詞曲，夢醒了就該勇敢告別。",
+      "tags": [
+        "chinese"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-mfQel3jxK-g",
+      "title": "凡人歌",
+      "artist": "李宗盛",
+      "originalArtist": null,
+      "category": "chinese",
+      "youtubeId": "mfQel3jxK-g",
+      "watchUrl": "https://www.youtube.com/watch?v=mfQel3jxK-g",
+      "year": 1991,
+      "note": "你我皆凡人，生在人世間。台視《碧海情天》主題曲。",
+      "tags": [
+        "chinese"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-o9pdd5oSxzU",
+      "title": "冬季到台北來看雨",
+      "artist": "孟庭葦",
+      "originalArtist": null,
+      "category": "chinese",
+      "youtubeId": "o9pdd5oSxzU",
+      "watchUrl": "https://www.youtube.com/watch?v=o9pdd5oSxzU",
+      "year": 1992,
+      "note": "冬季到台北來看雨，別在異鄉哭泣。（歌詞版影片）",
+      "tags": [
+        "chinese"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-IZ8-K3YPVN0",
+      "title": "花心",
+      "artist": "周華健",
+      "originalArtist": null,
+      "category": "chinese",
+      "youtubeId": "IZ8-K3YPVN0",
+      "watchUrl": "https://www.youtube.com/watch?v=IZ8-K3YPVN0",
+      "year": 1993,
+      "note": "春去春會來，花謝花會再開。",
+      "tags": [
+        "chinese"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-ZRCr3sqePzg",
+      "title": "吻別",
+      "artist": "張學友",
+      "originalArtist": null,
+      "category": "chinese",
+      "youtubeId": "ZRCr3sqePzg",
+      "watchUrl": "https://www.youtube.com/watch?v=ZRCr3sqePzg",
+      "year": 1993,
+      "note": "我和你吻別在無人的街，歌神的招牌情歌。",
+      "tags": [
+        "chinese"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-LlDz9vpIsl4",
+      "title": "忘情水",
+      "artist": "劉德華",
+      "originalArtist": null,
+      "category": "chinese",
+      "youtubeId": "LlDz9vpIsl4",
+      "watchUrl": "https://www.youtube.com/watch?v=LlDz9vpIsl4",
+      "year": 1994,
+      "note": "給我一杯忘情水，換我一夜不流淚。",
+      "tags": [
+        "chinese"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-fJ9rUzIMcZQ",
+      "title": "Bohemian Rhapsody",
+      "artist": "Queen",
+      "originalArtist": null,
+      "category": "english",
+      "youtubeId": "fJ9rUzIMcZQ",
+      "watchUrl": "https://www.youtube.com/watch?v=fJ9rUzIMcZQ",
+      "year": 1975,
+      "note": "歌劇式搖滾史詩，六分鐘聽完一個傳奇。",
+      "tags": [
+        "english"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-VdQY7BusJNU",
+      "title": "Time After Time",
+      "artist": "Cyndi Lauper",
+      "originalArtist": null,
+      "category": "english",
+      "youtubeId": "VdQY7BusJNU",
+      "watchUrl": "https://www.youtube.com/watch?v=VdQY7BusJNU",
+      "year": 1983,
+      "note": "溫柔的八零年代情歌，迷路時我會找到你。",
+      "tags": [
+        "english"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-OMOGaugKpzs",
+      "title": "Every Breath You Take",
+      "artist": "The Police",
+      "originalArtist": null,
+      "category": "english",
+      "youtubeId": "OMOGaugKpzs",
+      "watchUrl": "https://www.youtube.com/watch?v=OMOGaugKpzs",
+      "year": 1983,
+      "note": "每一次呼吸、每一個動作，我都在注視你。",
+      "tags": [
+        "english"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-s__rX_WL100",
+      "title": "Like a Virgin",
+      "artist": "Madonna",
+      "originalArtist": null,
+      "category": "english",
+      "youtubeId": "s__rX_WL100",
+      "watchUrl": "https://www.youtube.com/watch?v=s__rX_WL100",
+      "year": 1984,
+      "note": "瑪丹娜的成名舞曲，威尼斯運河上的經典 MV。",
+      "tags": [
+        "english"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-pIgZ7gMze7A",
+      "title": "Wake Me Up Before You Go-Go",
+      "artist": "Wham!",
+      "originalArtist": null,
+      "category": "english",
+      "youtubeId": "pIgZ7gMze7A",
+      "watchUrl": "https://www.youtube.com/watch?v=pIgZ7gMze7A",
+      "year": 1984,
+      "note": "Jitterbug 前奏一下，就忍不住想跳舞。",
+      "tags": [
+        "english"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-lDK9QqIzhwk",
+      "title": "Livin' on a Prayer",
+      "artist": "Bon Jovi",
+      "originalArtist": null,
+      "category": "english",
+      "youtubeId": "lDK9QqIzhwk",
+      "watchUrl": "https://www.youtube.com/watch?v=lDK9QqIzhwk",
+      "year": 1986,
+      "note": "Tommy and Gina 的故事，副歌全場大合唱。",
+      "tags": [
+        "english"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-1w7OgIMMRc4",
+      "title": "Sweet Child O' Mine",
+      "artist": "Guns N' Roses",
+      "originalArtist": null,
+      "category": "english",
+      "youtubeId": "1w7OgIMMRc4",
+      "watchUrl": "https://www.youtube.com/watch?v=1w7OgIMMRc4",
+      "year": 1987,
+      "note": "Slash 的吉他前奏一響，全場都認得。",
+      "tags": [
+        "english"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-eH3giaIzONA",
+      "title": "I Wanna Dance with Somebody",
+      "artist": "Whitney Houston",
+      "originalArtist": null,
+      "category": "english",
+      "youtubeId": "eH3giaIzONA",
+      "watchUrl": "https://www.youtube.com/watch?v=eH3giaIzONA",
+      "year": 1987,
+      "note": "惠妮的招牌舞曲，聽了就想站起來跳。",
+      "tags": [
+        "english"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-aNRKEIjQiIg",
+      "title": "Dr. Wily Stage 1",
+      "artist": "Capcom 官方樂團《洛克人2》",
+      "originalArtist": null,
+      "category": "anime_game",
+      "youtubeId": "aNRKEIjQiIg",
+      "watchUrl": "https://www.youtube.com/watch?v=aNRKEIjQiIg",
+      "year": 1988,
+      "note": "威利博士城堡第一關，官方 Rockman Special Band 演奏版。",
+      "tags": [
+        "anime_game"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-tdDysAsqPLI",
+      "title": "Korobeiniki（俄羅斯方塊主題）",
+      "artist": "田中宏和《俄羅斯方塊》Game Boy",
+      "originalArtist": null,
+      "category": "anime_game",
+      "youtubeId": "tdDysAsqPLI",
+      "watchUrl": "https://www.youtube.com/watch?v=tdDysAsqPLI",
+      "year": 1989,
+      "note": "Game Boy 版 A-Type BGM，改編俄羅斯民謠，方塊掉下來了。",
+      "tags": [
+        "anime_game"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-OmTJQVnNq5Y",
+      "title": "おどるポンポコリン",
+      "artist": "B.B.クィーンズ《櫻桃小丸子》ED",
+      "originalArtist": null,
+      "category": "anime_game",
+      "youtubeId": "OmTJQVnNq5Y",
+      "watchUrl": "https://www.youtube.com/watch?v=OmTJQVnNq5Y",
+      "year": 1990,
+      "note": "片尾曲。小丸子的招牌舞，官方初代片尾映像。",
+      "tags": [
+        "anime_game"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-DmnQr4B31Hc",
+      "title": "ムーンライト伝説（月光傳說）",
+      "artist": "DALI《美少女戰士》OP",
+      "originalArtist": null,
+      "category": "anime_game",
+      "youtubeId": "DmnQr4B31Hc",
+      "watchUrl": "https://www.youtube.com/watch?v=DmnQr4B31Hc",
+      "year": 1992,
+      "note": "片頭曲。月亮的魔法開始了（R 版 OP 映像）。",
+      "tags": [
+        "anime_game"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-KRebcnWzAVI",
+      "title": "微笑みの爆弾",
+      "artist": "馬渡松子《幽遊白書》OP",
+      "originalArtist": null,
+      "category": "anime_game",
+      "youtubeId": "KRebcnWzAVI",
+      "watchUrl": "https://www.youtube.com/watch?v=KRebcnWzAVI",
+      "year": 1992,
+      "note": "片頭曲。幽助的冒險，從這首開始。",
+      "tags": [
+        "anime_game"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-JzurtO4yHrM",
+      "title": "君が好きだと叫びたい",
+      "artist": "BAAD《灌籃高手》OP",
+      "originalArtist": null,
+      "category": "anime_game",
+      "youtubeId": "JzurtO4yHrM",
+      "watchUrl": "https://www.youtube.com/watch?v=JzurtO4yHrM",
+      "year": 1993,
+      "note": "片頭曲。想大聲說喜歡你，湘北的青春熱血。",
+      "tags": [
+        "anime_game"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-4l2gujtIUeI",
+      "title": "オラはにんきもの（我是萬人迷）",
+      "artist": "野原しんのすけ（矢島晶子）《蠟筆小新》OP",
+      "originalArtist": null,
+      "category": "anime_game",
+      "youtubeId": "4l2gujtIUeI",
+      "watchUrl": "https://www.youtube.com/watch?v=4l2gujtIUeI",
+      "year": 1993,
+      "note": "片頭曲 OP3。小新本人獻唱，我是人氣王！",
+      "tags": [
+        "anime_game"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-o6wtDPVkKqI",
+      "title": "残酷な天使のテーゼ",
+      "artist": "高橋洋子《新世紀福音戰士》OP",
+      "originalArtist": null,
+      "category": "anime_game",
+      "youtubeId": "o6wtDPVkKqI",
+      "watchUrl": "https://www.youtube.com/watch?v=o6wtDPVkKqI",
+      "year": 1995,
+      "note": "片頭曲。少年啊，成為神話吧。官方 MV。",
+      "tags": [
+        "anime_game"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-54hoKbTWon4",
+      "title": "Star Wars Main Theme",
+      "artist": "John Williams《星際大戰》",
+      "originalArtist": null,
+      "category": "movie",
+      "youtubeId": "54hoKbTWon4",
+      "watchUrl": "https://www.youtube.com/watch?v=54hoKbTWon4",
+      "year": 1977,
+      "note": "電影主題曲，維也納愛樂演奏版，銅管一響銀河就展開。",
+      "tags": [
+        "movie"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-yv86Xg1CqPQ",
+      "title": "さんぽ（散步）",
+      "artist": "井上あずみ《龍貓》",
+      "originalArtist": null,
+      "category": "movie",
+      "youtubeId": "yv86Xg1CqPQ",
+      "watchUrl": "https://www.youtube.com/watch?v=yv86Xg1CqPQ",
+      "year": 1988,
+      "note": "電影片頭曲。走吧走吧，我最喜歡散步了。",
+      "tags": [
+        "movie"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-pR4iCWB-VVQ",
+      "title": "海の見える街（看得見海的街道）",
+      "artist": "久石譲《魔女宅急便》",
+      "originalArtist": null,
+      "category": "movie",
+      "youtubeId": "pR4iCWB-VVQ",
+      "watchUrl": "https://www.youtube.com/watch?v=pR4iCWB-VVQ",
+      "year": 1989,
+      "note": "電影配樂。琪琪飛向海邊小鎮（久石譲官方頻道新錄版）。",
+      "tags": [
+        "movie"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-9bFHsd3o1w0",
+      "title": "My Heart Will Go On",
+      "artist": "Céline Dion《鐵達尼號》",
+      "originalArtist": null,
+      "category": "movie",
+      "youtubeId": "9bFHsd3o1w0",
+      "watchUrl": "https://www.youtube.com/watch?v=9bFHsd3o1w0",
+      "year": 1997,
+      "note": "電影主題曲。Near, far, wherever you are。",
+      "tags": [
+        "movie"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-yN4Uu0OlmTg",
+      "title": "Happy Xmas (War Is Over)",
+      "artist": "John Lennon & Yoko Ono",
+      "originalArtist": null,
+      "category": "christmas",
+      "youtubeId": "yN4Uu0OlmTg",
+      "watchUrl": "https://www.youtube.com/watch?v=yN4Uu0OlmTg",
+      "year": 1971,
+      "note": "聖誕反戰經典，So this is Christmas（MV 含歷史戰爭影像）。",
+      "tags": [
+        "christmas"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-E8gmARGvPlI",
+      "title": "Last Christmas",
+      "artist": "Wham!",
+      "originalArtist": null,
+      "category": "christmas",
+      "youtubeId": "E8gmARGvPlI",
+      "watchUrl": "https://www.youtube.com/watch?v=E8gmARGvPlI",
+      "year": 1984,
+      "note": "去年聖誕我把心給了你，聖誕必聽。",
+      "tags": [
+        "christmas"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-RH-xd5bPKTA",
+      "title": "Do They Know It's Christmas?",
+      "artist": "Band Aid",
+      "originalArtist": null,
+      "category": "christmas",
+      "youtubeId": "RH-xd5bPKTA",
+      "watchUrl": "https://www.youtube.com/watch?v=RH-xd5bPKTA",
+      "year": 1984,
+      "note": "群星慈善單曲，Feed the world。",
+      "tags": [
+        "christmas"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-Gv1qQXrha6c",
+      "title": "Tokyo Restless Night｜昭和レトロ シティポップ歌單",
+      "artist": "Vintage J-Pop Station・City Pop 長歌單",
+      "originalArtist": null,
+      "category": "friend",
+      "youtubeId": "Gv1qQXrha6c",
+      "watchUrl": "https://www.youtube.com/watch?v=Gv1qQXrha6c",
+      "year": 2026,
+      "note": "玩玩具狗推薦（好歌推薦）：1980 年代風格 City Pop 歌單，約 88 分鐘，適合當背景音樂慢慢聽。",
+      "tags": [
+        "friend"
+      ],
+      "addedBy": "玩玩具狗推薦",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-SzoUhBLeip8",
+      "title": "冷冷的聲音，卻有種讓人越聽越安心的力量",
+      "artist": "樂享時光 MelodyMoments・北歐民謠長直播",
+      "originalArtist": null,
+      "category": "friend",
+      "youtubeId": "SzoUhBLeip8",
+      "watchUrl": "https://www.youtube.com/watch?v=SzoUhBLeip8",
+      "year": 2026,
+      "note": "玩玩具狗推薦（好歌推薦）：北歐挪威民謠長直播，約 5.75 小時，適合閱讀、工作、夜晚放空。",
+      "tags": [
+        "friend"
+      ],
+      "addedBy": "玩玩具狗推薦",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-eHtjPBVTiCM",
+      "title": "《大悲咒》DJ 卡拉OK版",
+      "artist": "法寶影音・DJ 版",
+      "originalArtist": null,
+      "category": "friend",
+      "youtubeId": "eHtjPBVTiCM",
+      "watchUrl": "https://www.youtube.com/watch?v=eHtjPBVTiCM",
+      "year": 2026,
+      "note": "玩玩具狗推薦（好歌推薦）：大悲咒的 DJ 卡拉 OK 版，莊嚴又帶節奏。",
+      "tags": [
+        "friend"
+      ],
+      "addedBy": "玩玩具狗推薦",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-j2ri8wJ_CdE",
+      "title": "亂世書 霸王燒雞版",
+      "artist": "風華音紀 & 可樓・中文歌",
+      "originalArtist": null,
+      "category": "friend",
+      "youtubeId": "j2ri8wJ_CdE",
+      "watchUrl": "https://www.youtube.com/watch?v=j2ri8wJ_CdE",
+      "year": 2026,
+      "note": "玩玩具狗推薦（好歌推薦）：中文歌，Official Lyric Video。",
+      "tags": [
+        "friend"
+      ],
+      "addedBy": "玩玩具狗推薦",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-MnABPj_pQeU",
+      "title": "HIPHOP RAP 歌單",
+      "artist": "니미넴 ㅣ 힙합가게・韓國 Hip-Hop 歌單",
+      "originalArtist": null,
+      "category": "friend",
+      "youtubeId": "MnABPj_pQeU",
+      "watchUrl": "https://www.youtube.com/watch?v=MnABPj_pQeU",
+      "year": 2026,
+      "note": "玩玩具狗推薦（好歌推薦）：韓國 Hip-Hop／Rap 長歌單，約 1 小時 57 分，節奏很炸。",
+      "tags": [
+        "friend"
+      ],
+      "addedBy": "玩玩具狗推薦",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-dQEsHhwfhn4",
+      "title": "Dance Party｜Pop Dance - Big Room - Hard Dance",
+      "artist": "DJ Trixie M・電音混音",
+      "originalArtist": null,
+      "category": "friend",
+      "youtubeId": "dQEsHhwfhn4",
+      "watchUrl": "https://www.youtube.com/watch?v=dQEsHhwfhn4&t=6s",
+      "year": 2026,
+      "note": "玩玩具狗推薦（留言『再來一些 越南DJ』）：實際是歐美電音 Dance 混音，約 29 分鐘，原連結從 6 秒處開始。",
+      "tags": [
+        "friend"
+      ],
+      "addedBy": "玩玩具狗推薦",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-nuU2YHtxMik",
+      "title": "真夜中のドア〜stay with me",
+      "artist": "松原みき・City Pop 經典",
+      "originalArtist": null,
+      "category": "friend",
+      "youtubeId": "nuU2YHtxMik",
+      "watchUrl": "https://www.youtube.com/watch?v=nuU2YHtxMik",
+      "year": 1979,
+      "note": "玩玩具狗推薦（留言『再來一些 越南DJ』）：實際是日本 City Pop 經典，1979 年原曲，官方歌詞版。",
+      "tags": [
+        "friend"
+      ],
+      "addedBy": "玩玩具狗推薦",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-2dYQo0L2lqE",
+      "title": "80s Japanese CITY POP｜TOKYO MIDNIGHT DRIVE 歌單",
+      "artist": "Sui Stereo・City Pop 歌單",
+      "originalArtist": null,
+      "category": "friend",
+      "youtubeId": "2dYQo0L2lqE",
+      "watchUrl": "https://www.youtube.com/watch?v=2dYQo0L2lqE",
+      "year": 2026,
+      "note": "玩玩具狗推薦（留言『再來一些 越南DJ』）：實際是 80 年代日本 City Pop 歌單，約 68 分鐘，夜晚開車的感覺。",
+      "tags": [
+        "friend"
+      ],
+      "addedBy": "玩玩具狗推薦",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-W3xvcjPUx0E",
+      "title": "80 年代日本城市流行工作歌單",
+      "artist": "阿舊音樂・City Pop 歌單",
+      "originalArtist": null,
+      "category": "friend",
+      "youtubeId": "W3xvcjPUx0E",
+      "watchUrl": "https://www.youtube.com/watch?v=W3xvcjPUx0E",
+      "year": 2026,
+      "note": "玩玩具狗推薦（留言『再來一些 越南DJ』）：實際是 City Pop 放鬆歌單，約 3 小時，適合安靜工作時播放。",
+      "tags": [
+        "friend"
+      ],
+      "addedBy": "玩玩具狗推薦",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-_wlkJ30G2tU",
+      "title": "R&B Playlist",
+      "artist": "Ganzi Mood・韓國 R&B／Hip-Hop 歌單",
+      "originalArtist": null,
+      "category": "friend",
+      "youtubeId": "_wlkJ30G2tU",
+      "watchUrl": "https://www.youtube.com/watch?v=_wlkJ30G2tU",
+      "year": 2026,
+      "note": "玩玩具狗推薦（留言『再來一些 越南DJ』）：實際是韓國 R&B／Chillhop 歌單，約 2 小時，旋律很抓耳。",
+      "tags": [
+        "friend"
+      ],
+      "addedBy": "玩玩具狗推薦",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-jv5HTGRsMmk",
+      "title": "別找我麻煩",
+      "artist": "馮提莫（翻唱蔡健雅）",
+      "originalArtist": "蔡健雅",
+      "category": "mandopop",
+      "youtubeId": "jv5HTGRsMmk",
+      "watchUrl": "https://www.youtube.com/watch?v=jv5HTGRsMmk",
+      "year": 2016,
+      "note": "馮提莫翻唱，原唱蔡健雅。烏雲烏雲快走開，她早期翻唱走紅的代表作。",
+      "tags": [
+        "mandopop"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-WFk6cUDllk0",
+      "title": "你不懂我",
+      "artist": "馮提莫《28歲未成年》片頭曲",
+      "originalArtist": null,
+      "category": "mandopop",
+      "youtubeId": "WFk6cUDllk0",
+      "watchUrl": "https://www.youtube.com/watch?v=WFk6cUDllk0",
+      "year": 2016,
+      "note": "電影《28歲未成年》片頭曲，她從主播走向歌手的第一步。",
+      "tags": [
+        "mandopop"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-rhL_4V52-Us",
+      "title": "你在終點等我",
+      "artist": "馮提莫（翻唱王菲）",
+      "originalArtist": "王菲",
+      "category": "mandopop",
+      "youtubeId": "rhL_4V52-Us",
+      "watchUrl": "https://www.youtube.com/watch?v=rhL_4V52-Us",
+      "year": 2016,
+      "note": "馮提莫翻唱，原唱王菲。你給了我一把傘，撐住傾盆撒落的孤單。（歌詞版影片）",
+      "tags": [
+        "mandopop"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-C_-_TRYO97E",
+      "title": "我要你",
+      "artist": "馮提莫（翻唱任素汐）",
+      "originalArtist": "任素汐",
+      "category": "mandopop",
+      "youtubeId": "C_-_TRYO97E",
+      "watchUrl": "https://www.youtube.com/watch?v=C_-_TRYO97E",
+      "year": 2016,
+      "note": "馮提莫翻唱，原唱任素汐（電影《驢得水》）。我要你在我身旁，為我梳妝。",
+      "tags": [
+        "mandopop"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-PIYva_5d6gg",
+      "title": "識食物者為俊杰",
+      "artist": "馮提莫",
+      "originalArtist": null,
+      "category": "mandopop",
+      "youtubeId": "PIYva_5d6gg",
+      "watchUrl": "https://www.youtube.com/watch?v=PIYva_5d6gg",
+      "year": 2017,
+      "note": "她的首張個人單曲，吃貨神曲，暗杠創作製作。",
+      "tags": [
+        "mandopop"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-SV3ZHM8XxuI",
+      "title": "沈潔潔",
+      "artist": "馮提莫（翻唱暗杠）",
+      "originalArtist": "暗杠",
+      "category": "mandopop",
+      "youtubeId": "SV3ZHM8XxuI",
+      "watchUrl": "https://www.youtube.com/watch?v=SV3ZHM8XxuI",
+      "year": 2017,
+      "note": "馮提莫翻唱暗杠的作品，後來收錄為首張專輯第一首，晚安曲代表。",
+      "tags": [
+        "mandopop"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-oYx7OB_82Fo",
+      "title": "再見前任",
+      "artist": "馮提莫《前任3：再見前任》宣傳曲",
+      "originalArtist": null,
+      "category": "mandopop",
+      "youtubeId": "oYx7OB_82Fo",
+      "watchUrl": "https://www.youtube.com/watch?v=oYx7OB_82Fo",
+      "year": 2017,
+      "note": "電影《前任3：再見前任》同名宣傳曲，帶點爵士味的告別。",
+      "tags": [
+        "mandopop"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-G8V6FwtIciM",
+      "title": "佛系少女",
+      "artist": "馮提莫",
+      "originalArtist": null,
+      "category": "mandopop",
+      "youtubeId": "G8V6FwtIciM",
+      "watchUrl": "https://www.youtube.com/watch?v=G8V6FwtIciM",
+      "year": 2018,
+      "note": "她最有名的代表作，東方風雲榜十大金曲。假裝很佛系，自定義的甜蜜。（官方歌詞版）",
+      "tags": [
+        "mandopop"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-7duZZdCN6kg",
+      "title": "玻璃糖",
+      "artist": "馮提莫",
+      "originalArtist": null,
+      "category": "mandopop",
+      "youtubeId": "7duZZdCN6kg",
+      "watchUrl": "https://www.youtube.com/watch?v=7duZZdCN6kg",
+      "year": 2018,
+      "note": "明明在靠近，整顆心雀躍到北極。徐夢圓作曲的甜蜜單曲。",
+      "tags": [
+        "mandopop"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-SekWVfQwoiI",
+      "title": "哼",
+      "artist": "馮提莫",
+      "originalArtist": null,
+      "category": "mandopop",
+      "youtubeId": "SekWVfQwoiI",
+      "watchUrl": "https://www.youtube.com/watch?v=SekWVfQwoiI",
+      "year": 2018,
+      "note": "還習慣留著身旁的空位，一聲哼裡藏著倔強。（動態歌詞版）",
+      "tags": [
+        "mandopop"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-tBx_EH-Fr-0",
+      "title": "邊走邊愛",
+      "artist": "馮提莫",
+      "originalArtist": null,
+      "category": "mandopop",
+      "youtubeId": "tBx_EH-Fr-0",
+      "watchUrl": "https://www.youtube.com/watch?v=tBx_EH-Fr-0",
+      "year": 2018,
+      "note": "余佳運詞曲。因為你，我們學著邊走邊愛。（動態歌詞版）",
+      "tags": [
+        "mandopop"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-qmY3-Ew4epQ",
+      "title": "吹海風",
+      "artist": "馮提莫",
+      "originalArtist": null,
+      "category": "mandopop",
+      "youtubeId": "qmY3-Ew4epQ",
+      "watchUrl": "https://www.youtube.com/watch?v=qmY3-Ew4epQ",
+      "year": 2018,
+      "note": "想要吹海風看海鷗，和你一起遨遊，夏日的輕快。（歌詞版影片）",
+      "tags": [
+        "mandopop"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-SK_9IdeesWU",
+      "title": "青空",
+      "artist": "馮提莫",
+      "originalArtist": null,
+      "category": "mandopop",
+      "youtubeId": "SK_9IdeesWU",
+      "watchUrl": "https://www.youtube.com/watch?v=SK_9IdeesWU",
+      "year": 2018,
+      "note": "多慶幸在最好的年華，曾與你相遇。",
+      "tags": [
+        "mandopop"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-gCIltFKc6f4",
+      "title": "既視感",
+      "artist": "馮提莫",
+      "originalArtist": null,
+      "category": "mandopop",
+      "youtubeId": "gCIltFKc6f4",
+      "watchUrl": "https://www.youtube.com/watch?v=gCIltFKc6f4",
+      "year": 2018,
+      "note": "徐良詞曲，After Love 三部曲第一首，似曾相識的回憶。（官方 MV）",
+      "tags": [
+        "mandopop"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-k4RBET_V3TU",
+      "title": "單身逃亡",
+      "artist": "鄭智化",
+      "originalArtist": null,
+      "category": "chinese",
+      "youtubeId": "k4RBET_V3TU",
+      "watchUrl": "https://www.youtube.com/watch?v=k4RBET_V3TU",
+      "year": 1990,
+      "note": "一個人走向長長的街、冷冷的夜。金曲獎最佳年度歌曲提名。（官方 MV 節錄版）",
+      "tags": [
+        "chinese"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song--qNLjjDKq2k",
+      "title": "別哭，我最愛的人",
+      "artist": "鄭智化",
+      "originalArtist": null,
+      "category": "chinese",
+      "youtubeId": "-qNLjjDKq2k",
+      "watchUrl": "https://www.youtube.com/watch?v=-qNLjjDKq2k",
+      "year": 1990,
+      "note": "別哭，我最愛的人，今夜我如曇花綻放。收錄於《單身逃亡》專輯。（官方歌詞版）",
+      "tags": [
+        "chinese"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-LJtv-dRgV_0",
+      "title": "墮落天使",
+      "artist": "鄭智化",
+      "originalArtist": null,
+      "category": "chinese",
+      "youtubeId": "LJtv-dRgV_0",
+      "watchUrl": "https://www.youtube.com/watch?v=LJtv-dRgV_0",
+      "year": 1990,
+      "note": "她扮演過很多角色，卻從未扮演過自己。鄭智化寫社會邊緣女子的代表作。",
+      "tags": [
+        "chinese"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-7Oaw51_bHDY",
+      "title": "年輕時代",
+      "artist": "鄭智化",
+      "originalArtist": null,
+      "category": "chinese",
+      "youtubeId": "7Oaw51_bHDY",
+      "watchUrl": "https://www.youtube.com/watch?v=7Oaw51_bHDY",
+      "year": 1991,
+      "note": "有一點天真、有一點瘋狂。加入飛碟唱片的首張專輯主打。",
+      "tags": [
+        "chinese"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-KZ8Hxm2W5Ts",
+      "title": "瀟灑走一回",
+      "artist": "葉蒨文",
+      "originalArtist": null,
+      "category": "chinese",
+      "youtubeId": "KZ8Hxm2W5Ts",
+      "watchUrl": "https://www.youtube.com/watch?v=KZ8Hxm2W5Ts",
+      "year": 1991,
+      "note": "華視《京城四少》片頭曲。天地悠悠、過客匆匆，何不瀟灑走一回。",
+      "tags": [
+        "chinese"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-P1JUS4emI2s",
+      "title": "水手",
+      "artist": "鄭智化",
+      "originalArtist": null,
+      "category": "chinese",
+      "youtubeId": "P1JUS4emI2s",
+      "watchUrl": "https://www.youtube.com/watch?v=P1JUS4emI2s",
+      "year": 1992,
+      "note": "風雨中這點痛算什麼，擦乾淚不要怕，至少我們還有夢。",
+      "tags": [
+        "chinese"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-tDw_ULjZWA8",
+      "title": "容易受傷的女人",
+      "artist": "王菲（粵語）",
+      "originalArtist": null,
+      "category": "chinese",
+      "youtubeId": "tDw_ULjZWA8",
+      "watchUrl": "https://www.youtube.com/watch?v=tDw_ULjZWA8",
+      "year": 1992,
+      "note": "你說的「我是一個容易受傷的女人」就是這首，歌詞唱「極度容易受傷的女人」。粵語原版，改編自中島美雪作曲、千秋直美演唱的《ルージュ》（口紅），也是港劇《大時代》插曲。",
+      "tags": [
+        "chinese"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-tFXGhrHRLiA",
+      "title": "星星點燈",
+      "artist": "鄭智化",
+      "originalArtist": null,
+      "category": "chinese",
+      "youtubeId": "tFXGhrHRLiA",
+      "watchUrl": "https://www.youtube.com/watch?v=tFXGhrHRLiA",
+      "year": 1992,
+      "note": "星星點燈，照亮我的家門，也照亮我的前程。",
+      "tags": [
+        "chinese"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-9Lv394CKRZE",
+      "title": "大國民",
+      "artist": "鄭智化",
+      "originalArtist": null,
+      "category": "chinese",
+      "youtubeId": "9Lv394CKRZE",
+      "watchUrl": "https://www.youtube.com/watch?v=9Lv394CKRZE",
+      "year": 1993,
+      "note": "收錄於《落淚的戲子》，犀利諷刺當時台灣的社會與政治。",
+      "tags": [
+        "chinese"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-Xv5tdG8kiCo",
+      "title": "遊戲人間",
+      "artist": "鄭智化",
+      "originalArtist": null,
+      "category": "chinese",
+      "youtubeId": "Xv5tdG8kiCo",
+      "watchUrl": "https://www.youtube.com/watch?v=Xv5tdG8kiCo",
+      "year": 1995,
+      "note": "何不陪我一起放蕩遊戲人間，灑脫裡帶一點無奈。",
+      "tags": [
+        "chinese"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-Z8Mqw0b9ADs",
+      "title": "青花瓷",
+      "artist": "周杰倫",
+      "originalArtist": null,
+      "category": "gufeng",
+      "youtubeId": "Z8Mqw0b9ADs",
+      "watchUrl": "https://www.youtube.com/watch?v=Z8Mqw0b9ADs",
+      "year": 2007,
+      "note": "方文山詞、周杰倫曲。天青色等煙雨，而我在等你，中國風的經典招牌。（官方 MV）",
+      "tags": [
+        "gufeng"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-pOkpVo69DvU",
+      "title": "清明雨上",
+      "artist": "許嵩",
+      "originalArtist": null,
+      "category": "gufeng",
+      "youtubeId": "pOkpVo69DvU",
+      "watchUrl": "https://www.youtube.com/watch?v=pOkpVo69DvU",
+      "year": 2009,
+      "note": "收錄於首張專輯《自定義》。又是清明雨上，折菊寄到你身旁。（官方歌詞版 MV）",
+      "tags": [
+        "gufeng"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-wgDK2Wtf2Uo",
+      "title": "廬州月",
+      "artist": "許嵩",
+      "originalArtist": null,
+      "category": "gufeng",
+      "youtubeId": "wgDK2Wtf2Uo",
+      "watchUrl": "https://www.youtube.com/watch?v=wgDK2Wtf2Uo",
+      "year": 2009,
+      "note": "廬州月光灑在心上，月下的你不復當年模樣。後收錄於《尋霧啟示》。（官方歌詞版 MV）",
+      "tags": [
+        "gufeng"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-Z2601BDvx2U",
+      "title": "驚鴻一面",
+      "artist": "許嵩、黃齡",
+      "originalArtist": null,
+      "category": "gufeng",
+      "youtubeId": "Z2601BDvx2U",
+      "watchUrl": "https://www.youtube.com/watch?v=Z2601BDvx2U",
+      "year": 2014,
+      "note": "收錄於《不如吃茶去》，許嵩與黃齡對唱。翩若驚鴻，今生何求惟你。（官方完整版 MV）",
+      "tags": [
+        "gufeng"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-ZXLypXt8rwU",
+      "title": "半壺紗",
+      "artist": "劉珂矣",
+      "originalArtist": null,
+      "category": "gufeng",
+      "youtubeId": "ZXLypXt8rwU",
+      "watchUrl": "https://www.youtube.com/watch?v=ZXLypXt8rwU",
+      "year": 2014,
+      "note": "禪意中國風代表作，後來也是電視劇《小女花不棄》插曲。倘若我心中的山水，你眼中都看到。（官方 MV）",
+      "tags": [
+        "gufeng"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-C6YobfNjeqc",
+      "title": "牽絲戲",
+      "artist": "銀臨、Aki阿杰",
+      "originalArtist": null,
+      "category": "gufeng",
+      "youtubeId": "C6YobfNjeqc",
+      "watchUrl": "https://www.youtube.com/watch?v=C6YobfNjeqc",
+      "year": 2015,
+      "note": "銀臨作曲、Vagary 作詞，原唱銀臨與 Aki阿杰。蘭花指捻紅塵似水，傀儡翁與木偶的一生牽戀。",
+      "tags": [
+        "gufeng"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-cb2hVNAhPJ4",
+      "title": "不謂俠",
+      "artist": "蕭憶情Alex",
+      "originalArtist": null,
+      "category": "gufeng",
+      "youtubeId": "cb2hVNAhPJ4",
+      "watchUrl": "https://www.youtube.com/watch?v=cb2hVNAhPJ4",
+      "year": 2017,
+      "note": "收錄於專輯《蕭音瀰漫》。向江南折過花，對春風與紅蠟，憑我自由去，只做狂人不謂俠。",
+      "tags": [
+        "gufeng"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-9QWU14JNP8A",
+      "title": "琵琶行",
+      "artist": "奇然、沈謐仁",
+      "originalArtist": null,
+      "category": "gufeng",
+      "youtubeId": "9QWU14JNP8A",
+      "watchUrl": "https://www.youtube.com/watch?v=9QWU14JNP8A",
+      "year": 2017,
+      "note": "白居易原詩、徒有琴作曲。聽完這首，琵琶行也背起來了。（官方完整版 MV）",
+      "tags": [
+        "gufeng"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-UNlkhUpQCUg",
+      "title": "赤伶",
+      "artist": "HITA",
+      "originalArtist": null,
+      "category": "gufeng",
+      "youtubeId": "UNlkhUpQCUg",
+      "watchUrl": "https://www.youtube.com/watch?v=UNlkhUpQCUg",
+      "year": 2018,
+      "note": "原唱 HITA，戲腔古風代表作，李玉剛等人後來翻唱。台上人唱著，心碎離別歌。（動態歌詞版）",
+      "tags": [
+        "gufeng"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-5rCiLDbDcOc",
+      "title": "盜將行",
+      "artist": "花粥、馬雨陽",
+      "originalArtist": null,
+      "category": "gufeng",
+      "youtubeId": "5rCiLDbDcOc",
+      "watchUrl": "https://www.youtube.com/watch?v=5rCiLDbDcOc",
+      "year": 2018,
+      "note": "姬霄作詞、花粥作曲，收錄於《粥請客（二）》。枕風宿雪多年，我與虎謀早餐。",
+      "tags": [
+        "gufeng"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-lxR_QR7oHFc",
+      "title": "出山",
+      "artist": "花粥、王勝男",
+      "originalArtist": null,
+      "category": "gufeng",
+      "youtubeId": "lxR_QR7oHFc",
+      "watchUrl": "https://www.youtube.com/watch?v=lxR_QR7oHFc",
+      "year": 2018,
+      "note": "收錄於《粥請客（四）》。有人迷途知返，便是苦盡甘來。（動態歌詞版）",
+      "tags": [
+        "gufeng"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-q2WvTaqe9zU",
+      "title": "芒種",
+      "artist": "音闕詩聽、趙方婧",
+      "originalArtist": null,
+      "category": "gufeng",
+      "youtubeId": "q2WvTaqe9zU",
+      "watchUrl": "https://www.youtube.com/watch?v=q2WvTaqe9zU",
+      "year": 2019,
+      "note": "音闕詩聽《二十四節氣》系列，趙方婧演唱。一想到你我就，空恨別夢久。（官方 MV）",
+      "tags": [
+        "gufeng"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-Ih-wIsU3EVY",
+      "title": "燕無歇",
+      "artist": "蔣雪兒",
+      "originalArtist": null,
+      "category": "gufeng",
+      "youtubeId": "Ih-wIsU3EVY",
+      "watchUrl": "https://www.youtube.com/watch?v=Ih-wIsU3EVY",
+      "year": 2020,
+      "note": "主人點名。原唱蔣雪兒（男聲半陽），是七叔呢後來也有演唱版本。勞燕分飛，寂寥的夜裡淚兩行。",
+      "tags": [
+        "gufeng"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-LfcC0elgAzo",
+      "title": "虞兮嘆",
+      "artist": "聞人聽書_",
+      "originalArtist": null,
+      "category": "gufeng",
+      "youtubeId": "LfcC0elgAzo",
+      "watchUrl": "https://www.youtube.com/watch?v=LfcC0elgAzo",
+      "year": 2020,
+      "note": "主人點名。原唱查證是聞人聽書_，祝何詞曲，蔣雪兒製作。垓下一曲離亂，楚歌聲四方，唱項羽與虞姬。（動態歌詞版）",
+      "tags": [
+        "gufeng"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-1v1CiLQXho8",
+      "title": "踏山河",
+      "artist": "是七叔呢",
+      "originalArtist": null,
+      "category": "gufeng",
+      "youtubeId": "1v1CiLQXho8",
+      "watchUrl": "https://www.youtube.com/watch?v=1v1CiLQXho8",
+      "year": 2020,
+      "note": "主人點名。祝何詞曲。而我槍出如龍，乾坤撼動一嘯破蒼穹。（動態歌詞版）",
+      "tags": [
+        "gufeng"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-mGeiABBB5f8",
+      "title": "泡沫",
+      "artist": "鄧紫棋 G.E.M.",
+      "originalArtist": null,
+      "category": "mandopop",
+      "youtubeId": "mGeiABBB5f8",
+      "watchUrl": "https://www.youtube.com/watch?v=mGeiABBB5f8",
+      "year": 2012,
+      "note": "G.E.M. 詞曲，收錄於《Xposed》，《我是歌手2》爆紅代表作。陽光下的泡沫，是彩色的。（官方 MV，一鏡到底）",
+      "tags": [
+        "mandopop"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-4OqXWzekVw4",
+      "title": "喜歡你",
+      "artist": "鄧紫棋 G.E.M.（翻唱 Beyond）",
+      "originalArtist": "Beyond",
+      "category": "mandopop",
+      "youtubeId": "4OqXWzekVw4",
+      "watchUrl": "https://www.youtube.com/watch?v=4OqXWzekVw4",
+      "year": 2014,
+      "note": "G.E.M. 翻唱，原唱 Beyond（黃家駒詞曲，1988 年粵語歌）。她在《我是歌手2》唱紅，喜歡你，那雙眼動人。（官方 MV）",
+      "tags": [
+        "mandopop"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-Lhel0tzHE08",
+      "title": "再見",
+      "artist": "鄧紫棋 G.E.M.",
+      "originalArtist": null,
+      "category": "mandopop",
+      "youtubeId": "Lhel0tzHE08",
+      "watchUrl": "https://www.youtube.com/watch?v=Lhel0tzHE08",
+      "year": 2015,
+      "note": "G.E.M. 詞曲，收錄於全創作視聽專輯《新的心跳》。不要對我說再見。（官方 MV）",
+      "tags": [
+        "mandopop"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-FWtbGkpdoP4",
+      "title": "來自天堂的魔鬼",
+      "artist": "鄧紫棋 G.E.M.",
+      "originalArtist": null,
+      "category": "mandopop",
+      "youtubeId": "FWtbGkpdoP4",
+      "watchUrl": "https://www.youtube.com/watch?v=FWtbGkpdoP4",
+      "year": 2015,
+      "note": "G.E.M. 詞曲，收錄於《新的心跳》電音主打。你是牛頓頭上那顆，若無其事的蘋果。（官方 MV）",
+      "tags": [
+        "mandopop"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-T4SimnaiktU",
+      "title": "光年之外",
+      "artist": "鄧紫棋 G.E.M.",
+      "originalArtist": null,
+      "category": "mandopop",
+      "youtubeId": "T4SimnaiktU",
+      "watchUrl": "https://www.youtube.com/watch?v=T4SimnaiktU",
+      "year": 2016,
+      "note": "G.E.M. 原唱版，詞曲都是她，電影《太空潛航者》中文主題曲。緣份讓我們相遇亂世以外。（官方 MV）",
+      "tags": [
+        "mandopop"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-AsC0CN2eGkY",
+      "title": "光年之外（蔡佩軒療癒版）",
+      "artist": "蔡佩軒（翻唱鄧紫棋 G.E.M.）",
+      "originalArtist": "鄧紫棋 G.E.M.",
+      "category": "mandopop",
+      "youtubeId": "AsC0CN2eGkY",
+      "watchUrl": "https://www.youtube.com/watch?v=AsC0CN2eGkY",
+      "year": 2017,
+      "note": "主人點名。蔡佩軒翻唱，原唱鄧紫棋 G.E.M.（2016 年）；年份為蔡佩軒翻唱版上傳年份，鋼琴貫穿的療癒詮釋。",
+      "tags": [
+        "mandopop"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-K1BJ4M14ANQ",
+      "title": "告白氣球（女生Rap版）",
+      "artist": "蔡佩軒（翻唱周杰倫）",
+      "originalArtist": "周杰倫",
+      "category": "mandopop",
+      "youtubeId": "K1BJ4M14ANQ",
+      "watchUrl": "https://www.youtube.com/watch?v=K1BJ4M14ANQ",
+      "year": 2017,
+      "note": "蔡佩軒翻唱，原唱周杰倫（方文山詞）；年份為翻唱版上傳年份，情人節特別版還加了俏皮 Rap。",
+      "tags": [
+        "mandopop"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-Yy54T92oHJ0",
+      "title": "演員（女生深情版）",
+      "artist": "蔡佩軒（翻唱薛之謙）",
+      "originalArtist": "薛之謙",
+      "category": "mandopop",
+      "youtubeId": "Yy54T92oHJ0",
+      "watchUrl": "https://www.youtube.com/watch?v=Yy54T92oHJ0",
+      "year": 2017,
+      "note": "蔡佩軒翻唱，原唱薛之謙；年份為翻唱版上傳年份。她直播必點曲，簡單點，說話的方式簡單點。",
+      "tags": [
+        "mandopop"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-DdLgI5S0LeI",
+      "title": "漂向北方（女生版）",
+      "artist": "蔡佩軒（翻唱黃明志 feat. 王力宏）",
+      "originalArtist": "黃明志 feat. 王力宏",
+      "category": "mandopop",
+      "youtubeId": "DdLgI5S0LeI",
+      "watchUrl": "https://www.youtube.com/watch?v=DdLgI5S0LeI",
+      "year": 2017,
+      "note": "蔡佩軒翻唱，原唱黃明志 feat. 王力宏；年份為翻唱版上傳年份。鋼琴柔情版，黃明志都轉發稱讚是仙女版。",
+      "tags": [
+        "mandopop"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-LwK0kwxQZ2w",
+      "title": "永不失聯的愛",
+      "artist": "蔡佩軒（翻唱周興哲）",
+      "originalArtist": "周興哲",
+      "category": "mandopop",
+      "youtubeId": "LwK0kwxQZ2w",
+      "watchUrl": "https://www.youtube.com/watch?v=LwK0kwxQZ2w",
+      "year": 2017,
+      "note": "蔡佩軒翻唱，原唱周興哲；年份為翻唱版上傳年份。你經歷過這一輩子都不想失聯的愛嗎？",
+      "tags": [
+        "mandopop"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-kLvnet_N3ZM",
+      "title": "剛好遇見你（女生版）",
+      "artist": "蔡佩軒（翻唱李玉剛）",
+      "originalArtist": "李玉剛",
+      "category": "mandopop",
+      "youtubeId": "kLvnet_N3ZM",
+      "watchUrl": "https://www.youtube.com/watch?v=kLvnet_N3ZM",
+      "year": 2017,
+      "note": "主人點名。蔡佩軒翻唱，原唱李玉剛；年份為翻唱版上傳年份。因為剛好遇見你，留下十年的期許。",
+      "tags": [
+        "mandopop"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-FlxOcwvDH6U",
+      "title": "追光者",
+      "artist": "蔡佩軒（翻唱岑寧兒）",
+      "originalArtist": "岑寧兒",
+      "category": "mandopop",
+      "youtubeId": "FlxOcwvDH6U",
+      "watchUrl": "https://www.youtube.com/watch?v=FlxOcwvDH6U",
+      "year": 2017,
+      "note": "主人點名。蔡佩軒翻唱，原唱岑寧兒，電視劇《夏至未至》插曲；年份為翻唱版上傳年份（2018 年初數位上架）。我可以跟在你身後，像影子追著光夢遊。",
+      "tags": [
+        "mandopop"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-2pXXjBe1fXo",
+      "title": "我們不一樣（女生版）",
+      "artist": "蔡佩軒（翻唱大壯）",
+      "originalArtist": "大壯",
+      "category": "mandopop",
+      "youtubeId": "2pXXjBe1fXo",
+      "watchUrl": "https://www.youtube.com/watch?v=2pXXjBe1fXo",
+      "year": 2017,
+      "note": "蔡佩軒翻唱，原唱大壯；年份為翻唱版上傳年份。我們不一樣，每個人都有不同的境遇。",
+      "tags": [
+        "mandopop"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-ZY16E9gstQA",
+      "title": "體面",
+      "artist": "蔡佩軒（翻唱于文文）",
+      "originalArtist": "于文文",
+      "category": "mandopop",
+      "youtubeId": "ZY16E9gstQA",
+      "watchUrl": "https://www.youtube.com/watch?v=ZY16E9gstQA",
+      "year": 2018,
+      "note": "蔡佩軒翻唱，原唱于文文，電影《前任3：再見前任》插曲；年份為翻唱版上傳年份。分手應該體面，誰都不要說抱歉。",
+      "tags": [
+        "mandopop"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-ma7r2HGqwXs",
+      "title": "倒數",
+      "artist": "鄧紫棋 G.E.M.",
+      "originalArtist": null,
+      "category": "mandopop",
+      "youtubeId": "ma7r2HGqwXs",
+      "watchUrl": "https://www.youtube.com/watch?v=ma7r2HGqwXs",
+      "year": 2018,
+      "note": "G.E.M. 全創作單曲，收錄於 EP《另一個童話》。在有限時間裡，是否有無限種相愛的可能。（官方 MV）",
+      "tags": [
+        "mandopop"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-GB0VfVORlcU",
+      "title": "說好不哭（女生療癒版）",
+      "artist": "蔡佩軒（翻唱周杰倫 with 阿信）",
+      "originalArtist": "周杰倫 with 阿信",
+      "category": "mandopop",
+      "youtubeId": "GB0VfVORlcU",
+      "watchUrl": "https://www.youtube.com/watch?v=GB0VfVORlcU",
+      "year": 2019,
+      "note": "蔡佩軒翻唱，原唱周杰倫 with 五月天阿信；年份為翻唱版上傳年份。說好不哭讓我走。",
+      "tags": [
+        "mandopop"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-7XlqcS6B7WA",
+      "title": "句號",
+      "artist": "鄧紫棋 G.E.M.",
+      "originalArtist": null,
+      "category": "mandopop",
+      "youtubeId": "7XlqcS6B7WA",
+      "watchUrl": "https://www.youtube.com/watch?v=7XlqcS6B7WA",
+      "year": 2019,
+      "note": "G.E.M. 詞曲，收錄於《摩天動物園》，告別過去、重新出發的代表作。可惜我們終於來到，一個句號。（官方 MV）",
+      "tags": [
+        "mandopop"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-A6gIat5xLWI",
+      "title": "摩天動物園",
+      "artist": "鄧紫棋 G.E.M.",
+      "originalArtist": null,
+      "category": "mandopop",
+      "youtubeId": "A6gIat5xLWI",
+      "watchUrl": "https://www.youtube.com/watch?v=A6gIat5xLWI",
+      "year": 2019,
+      "note": "G.E.M. 詞曲，同名專輯主打，以動物隱喻人性，專輯獲金曲獎評審團獎。平地上人們築起萬丈高樓。（官方 MV）",
+      "tags": [
+        "mandopop"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-H4dTqj_rnmU",
+      "title": "9420",
+      "artist": "麥小兜",
+      "originalArtist": null,
+      "category": "mandopop",
+      "youtubeId": "H4dTqj_rnmU",
+      "watchUrl": "https://www.youtube.com/watch?v=H4dTqj_rnmU",
+      "year": 2017,
+      "note": "主人點名。麥小兜原唱版，可澤作詞作曲，2017 年 10 月 24 日發行。9420 諧音「就是愛你」：關於我們，我只想說，簡單一句就是愛你。（MV）",
+      "tags": [
+        "mandopop"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-R1hYk-f4XKE",
+      "title": "青衣（可樓版）",
+      "artist": "可樓",
+      "originalArtist": null,
+      "category": "gufeng",
+      "youtubeId": "R1hYk-f4XKE",
+      "watchUrl": "https://www.youtube.com/watch?v=R1hYk-f4XKE",
+      "year": 2026,
+      "note": "主人點名。可樓演唱的戲腔古風，2026 年 5 月 9 日發行單曲。聽戲人嘆流年憶往昔，我為你唱一曲如游絲的氣息。（官方音源）",
+      "tags": [
+        "gufeng"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-WhE44PvCpjY",
+      "title": "青衣（可樓DJ版）",
+      "artist": "可樓",
+      "originalArtist": null,
+      "category": "gufeng",
+      "youtubeId": "WhE44PvCpjY",
+      "watchUrl": "https://www.youtube.com/watch?v=WhE44PvCpjY",
+      "year": 2026,
+      "note": "可樓演唱，DJ 版，2026 年 3 月 9 日發行單曲。古風戲腔加上電音節奏，誰傾城美麗別過了虞姬。（官方音源）",
+      "tags": [
+        "gufeng"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-sHD_z90ZKV0",
+      "title": "稻香",
+      "artist": "周杰倫",
+      "originalArtist": null,
+      "category": "mandopop",
+      "youtubeId": "sHD_z90ZKV0",
+      "watchUrl": "https://www.youtube.com/watch?v=sHD_z90ZKV0",
+      "year": 2008,
+      "note": "主人點名。周杰倫詞曲，收錄於《魔杰座》。還記得你說家是唯一的城堡，隨著稻香河流繼續奔跑。（官方 MV）",
+      "tags": [
+        "mandopop"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-bu7nU9Mhpyo",
+      "title": "告白氣球",
+      "artist": "周杰倫",
+      "originalArtist": null,
+      "category": "mandopop",
+      "youtubeId": "bu7nU9Mhpyo",
+      "watchUrl": "https://www.youtube.com/watch?v=bu7nU9Mhpyo",
+      "year": 2016,
+      "note": "主人點名。周杰倫原唱版，方文山詞、周杰倫曲，收錄於《周杰倫的床邊故事》，巴黎取景、派偉俊特別演出。塞納河畔，左岸的咖啡。歌單裡另有蔡佩軒女生 Rap 翻唱版。（官方 MV）",
+      "tags": [
+        "mandopop"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-tnWQ4v1OJ4I",
+      "title": "紅昭願",
+      "artist": "音闕詩聽、王梓鈺",
+      "originalArtist": null,
+      "category": "gufeng",
+      "youtubeId": "tnWQ4v1OJ4I",
+      "watchUrl": "https://www.youtube.com/watch?v=tnWQ4v1OJ4I",
+      "year": 2017,
+      "note": "主人點名。音闕詩聽出品、王梓鈺演唱，偏生梓歸詞、殤小謹曲，2017 年正式發行，古風加電音的代表作。手中雕刻生花，刀鋒千轉蜿蜒成畫。（動態歌詞版）",
+      "tags": [
+        "gufeng"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    },
+    {
+      "id": "song-VOGZcNzscGg",
+      "title": "浪子閒話",
+      "artist": "花僮",
+      "originalArtist": null,
+      "category": "gufeng",
+      "youtubeId": "VOGZcNzscGg",
+      "watchUrl": "https://www.youtube.com/watch?v=VOGZcNzscGg",
+      "year": 2020,
+      "note": "主人點名。花僮作曲並演唱、周仁作詞，2020 年 11 月 6 日發行單曲，中國風。我飲過風咽過沙，浪子無錢逛酒家。（官方音源）",
+      "tags": [
+        "gufeng"
+      ],
+      "addedBy": "月劍月劍天與小豬精選",
+      "verification": {
+        "embeddable": true,
+        "taiwanPlayable": true,
+        "checked": true
+      },
+      "deleted": false
+    }
+  ]
+}
