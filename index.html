@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>球球語音聊天室 🐶</title>
+<script src="https://unpkg.com/peerjs@1.5.4/dist/peerjs.min.js"></script>
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;font-family:system-ui,"Noto Sans TC",sans-serif;background:linear-gradient(180deg,#fff7e6,#ffe9d6);color:#5a4632;min-height:100vh}
+  header{text-align:center;padding:20px 12px 8px}
+  h1{margin:0;font-size:26px}
+  .sub{color:#a07a4f;font-size:14px;margin-top:4px}
+  main{max-width:760px;margin:0 auto;padding:12px}
+  .card{background:#fffdf8;border:2px solid #f3d9b0;border-radius:20px;padding:18px;box-shadow:0 4px 14px rgba(180,130,60,.12)}
+  label{display:block;font-size:14px;margin:10px 0 4px;color:#8a6a45}
+  input{width:100%;padding:12px;border:2px solid #f0d7ae;border-radius:12px;font-size:16px;background:#fff}
+  button{border:0;border-radius:999px;padding:12px 20px;font-size:16px;cursor:pointer;background:#f4a259;color:#fff;font-weight:700}
+  button.secondary{background:#fff;color:#c47b3a;border:2px solid #f0d7ae}
+  button.danger{background:#e76f51}
+  .row{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+  .row button{flex:1}
+  #room{display:none}
+  #grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:12px;margin:14px 0}
+  .peer{background:#fff;border:3px solid #f3d9b0;border-radius:18px;padding:16px 8px;text-align:center;transition:border-color .15s, box-shadow .15s}
+  .peer.speaking{border-color:#f4a259;box-shadow:0 0 0 4px rgba(244,162,89,.35)}
+  .peer .face{font-size:44px;line-height:1}
+  .peer .name{margin-top:6px;font-weight:700;word-break:break-all}
+  .peer .state{font-size:12px;color:#a07a4f}
+  #chat{height:180px;overflow-y:auto;background:#fff;border:2px solid #f3d9b0;border-radius:14px;padding:10px;font-size:14px}
+  #chat .sys{color:#b08a5a;text-align:center}
+  #chat div{margin:3px 0}
+  .chatrow{display:flex;gap:8px;margin-top:8px}
+  .chatrow input{flex:1}
+  #status{text-align:center;color:#a07a4f;font-size:14px;min-height:20px}
+  .hint{font-size:13px;color:#a07a4f;margin-top:10px;line-height:1.6}
+</style>
+</head>
+<body>
+<header>
+  <h1>🐶 球球語音聊天室</h1>
+  <div class="sub">柴犬為主，其他可愛動物一起聊天</div>
+</header>
+<main>
+  <section id="lobby" class="card">
+    <label for="nick">你的暱稱</label>
+    <input id="nick" maxlength="20" placeholder="例如：玩玩具狗">
+    <label for="roomcode">房間代碼（大家打一樣就進同一間）</label>
+    <input id="roomcode" maxlength="30" placeholder="例如：qiuqiu">
+    <div class="row">
+      <button id="join">🎙️ 進入語音房</button>
+      <button id="random" class="secondary">🎲 隨機代碼</button>
+    </div>
+    <p class="hint">請用 <b>Chrome</b> 開這個頁面，麥克風才會正常。把連結分享給朋友，大家打同一個房間代碼就能一起講話。</p>
+    <p id="status"></p>
+  </section>
+
+  <section id="room" class="card">
+    <div id="status2" style="text-align:center;color:#a07a4f"></div>
+    <div id="grid"></div>
+    <div class="row">
+      <button id="mute" class="secondary">🔇 靜音</button>
+      <button id="copy" class="secondary">🔗 複製邀請連結</button>
+      <button id="leave" class="danger">離開</button>
+    </div>
+    <label>文字聊天</label>
+    <div id="chat"></div>
+    <div class="chatrow">
+      <input id="msg" maxlength="300" placeholder="打字聊天…">
+      <button id="send">送出</button>
+    </div>
+  </section>
+</main>
+<script>
+const FACES = ["🐶","🐷","🐰","🐱","🦊","🐧","🐼","🐥","🦝","🐻"];
+const $ = id => document.getElementById(id);
+const params = new URLSearchParams(location.search);
+if (params.get("room")) $("roomcode").value = params.get("room");
+$("nick").value = localStorage.getItem("vr-nick") || "";
+
+let peer=null, myStream=null, myNick="", roomCode="", muted=false;
+const peers = new Map(); // peerId -> {nick, conn, call, el, audio}
+
+function faceFor(name){ let h=0; for(const c of name) h=(h*31+c.charCodeAt(0))>>>0; return FACES[h%FACES.length]; }
+function setStatus(t){ $("status").textContent=t; }
+function sysMsg(t){ const d=document.createElement("div"); d.className="sys"; d.textContent=t; $("chat").appendChild(d); $("chat").scrollTop=1e9; }
+function chatMsg(nick,text){ const d=document.createElement("div"); d.innerHTML="<b></b>：<span></span>"; d.querySelector("b").textContent=nick; d.querySelector("span").textContent=text; $("chat").appendChild(d); $("chat").scrollTop=1e9; }
+
+function addTile(id,nick,isMe){
+  removeTile(id);
+  const el=document.createElement("div"); el.className="peer"; el.id="tile-"+CSS.escape(id);
+  el.innerHTML='<div class="face"></div><div class="name"></div><div class="state"></div>';
+  el.querySelector(".face").textContent=faceFor(nick);
+  el.querySelector(".name").textContent=nick+(isMe?"（我）":"");
+  el.querySelector(".state").textContent=isMe?"麥克風開啟中":"連線中…";
+  $("grid").appendChild(el); return el;
+}
+function removeTile(id){ const el=$("tile-"+CSS.escape(id)); if(el) el.remove(); }
+
+function watchSpeaking(stream, tile){
+  try{
+    const ctx=new (window.AudioContext||window.webkitAudioContext)();
+    const src=ctx.createMediaStreamSource(stream);
+    const an=ctx.createAnalyser(); an.fftSize=512; src.connect(an);
+    const buf=new Uint8Array(an.frequencyBinCount);
+    (function loop(){
+      if(!document.body.contains(tile)) { ctx.close(); return; }
+      an.getByteTimeDomainData(buf);
+      let sum=0; for(const v of buf){ const d=(v-128)/128; sum+=d*d; }
+      tile.classList.toggle("speaking", Math.sqrt(sum/buf.length)>0.04);
+      requestAnimationFrame(loop);
+    })();
+  }catch(e){}
+}
+
+function cleanupPeer(id){
+  const p=peers.get(id); if(!p) return;
+  if(p.nick) sysMsg(p.nick+" 離開了");
+  try{p.conn&&p.conn.close()}catch(e){}
+  try{p.call&&p.call.close()}catch(e){}
+  if(p.audio) p.audio.remove();
+  removeTile(id); peers.delete(id);
+}
+
+function setupConn(conn){
+  const id=conn.peer;
+  if(!peers.has(id)) peers.set(id,{});
+  peers.get(id).conn=conn;
+  conn.on("data", data=>{
+    if(data.type==="hello"){
+      const p=peers.get(id); p.nick=data.nick;
+      const tile=addTile(id,data.nick,false);
+      tile.querySelector(".state").textContent="已連線";
+      sysMsg(data.nick+" 進來了 🎉");
+      // tell them who else is here so they can connect to everyone
+      const others=[...peers.entries()].filter(([pid,p])=>pid!==id&&p.nick).map(([pid,p])=>({id:pid,nick:p.nick}));
+      conn.send({type:"roster", peers:others});
+    }
+    if(data.type==="roster"){
+      for(const o of data.peers){ if(o.id!==peer.id && !peers.has(o.id)) connectTo(o.id); }
+    }
+    if(data.type==="chat") chatMsg(peers.get(id)?.nick||"朋友", data.text);
+  });
+  conn.on("close", ()=>cleanupPeer(id));
+  conn.on("error", ()=>cleanupPeer(id));
+}
+
+function setupCall(call){
+  const id=call.peer;
+  if(!peers.has(id)) peers.set(id,{});
+  peers.get(id).call=call;
+  call.on("stream", stream=>{
+    const p=peers.get(id);
+    if(p.audio) p.audio.remove();
+    const audio=document.createElement("audio"); audio.autoplay=true; audio.srcObject=stream;
+    document.body.appendChild(audio); p.audio=audio;
+    const tile=$("tile-"+CSS.escape(id));
+    if(tile) watchSpeaking(stream,tile);
+  });
+  call.on("close", ()=>{});
+  call.on("error", ()=>{});
+}
+
+function connectTo(id){
+  if(id===peer.id || peers.has(id)) return;
+  peers.set(id,{});
+  const conn=peer.connect(id,{reliable:true});
+  conn.on("open", ()=>conn.send({type:"hello",nick:myNick}));
+  setupConn(conn);
+  const call=peer.call(id,myStream);
+  setupCall(call);
+}
+
+async function join(){
+  myNick=$("nick").value.trim()||"小柴";
+  roomCode=$("roomcode").value.trim().toLowerCase().replace(/[^a-z0-9-]/g,"");
+  if(!roomCode){ setStatus("請先打房間代碼，或按隨機代碼"); return; }
+  localStorage.setItem("vr-nick",myNick);
+  setStatus("正在要麥克風權限…");
+  try{
+    myStream=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:true,noiseSuppression:true}});
+  }catch(e){
+    setStatus("麥克風被擋了 😢 請用 Chrome 開，並允許麥克風權限。");
+    return;
+  }
+  setStatus("連線中…");
+  const hostId="qiuqiu-voice-"+roomCode+"-host";
+  peer=new Peer(undefined,{config:{iceServers:[{urls:"stun:stun.l.google.com:19302"}]}});
+  peer.on("open", myId=>{
+    $("lobby").style.display="none"; $("room").style.display="block";
+    $("status2").textContent="房間代碼："+roomCode;
+    const myTile=addTile(myId,myNick,true);
+    watchSpeaking(myStream,myTile);
+    sysMsg("你進來了，把邀請連結分享給朋友吧 🐾");
+    // try to find the room host; if nobody answers, become the host
+    let found=false;
+    const probe=peer.connect(hostId,{reliable:true});
+    const timer=setTimeout(()=>{
+      if(found) return;
+      try{probe.close()}catch(e){}
+      becomeHost(hostId,myId);
+    },2500);
+    probe.on("open",()=>{
+      found=true; clearTimeout(timer);
+      peers.set(hostId,{conn:probe});
+      setupConn(probe);
+      probe.send({type:"hello",nick:myNick});
+      setupCall(peer.call(hostId,myStream));
+    });
+    probe.on("error",()=>{});
+  });
+  peer.on("connection", conn=>setupConn(conn));
+  peer.on("call", call=>{ call.answer(myStream); setupCall(call); });
+  peer.on("error", e=>{ console.warn(e); });
+}
+
+function becomeHost(hostId,myId){
+  // re-register with the well-known host id so others can find the room
+  const old=peer;
+  peer=new Peer(hostId,{config:{iceServers:[{urls:"stun:stun.l.google.com:19302"}]}});
+  peer.on("open", ()=>{
+    sysMsg("你是第一個進房的人，朋友用同一個代碼就能找到你");
+    const tile=$("tile-"+CSS.escape(myId));
+    if(tile){ tile.id="tile-"+CSS.escape(hostId); }
+  });
+  peer.on("connection", conn=>setupConn(conn));
+  peer.on("call", call=>{ call.answer(myStream); setupCall(call); });
+  peer.on("error", e=>{
+    if(e.type==="unavailable-id"){ sysMsg("房間剛好有人先進了，重新整理再試一次"); }
+    console.warn(e);
+  });
+  try{old.destroy()}catch(e){}
+}
+
+$("join").onclick=join;
+$("random").onclick=()=>{ $("roomcode").value="room-"+Math.random().toString(36).slice(2,7); };
+$("mute").onclick=()=>{
+  muted=!muted;
+  myStream.getAudioTracks().forEach(t=>t.enabled=!muted);
+  $("mute").textContent=muted?"🎙️ 取消靜音":"🔇 靜音";
+};
+$("copy").onclick=async()=>{
+  const url=location.origin+location.pathname+"?room="+encodeURIComponent(roomCode);
+  try{ await navigator.clipboard.writeText(url); sysMsg("邀請連結複製好了 📋"); }
+  catch(e){ prompt("複製這個連結分享給朋友：",url); }
+};
+$("leave").onclick=()=>location.reload();
+function sendChat(){
+  const text=$("msg").value.trim(); if(!text) return;
+  $("msg").value="";
+  chatMsg(myNick,text);
+  for(const p of peers.values()){ try{p.conn&&p.conn.send({type:"chat",text})}catch(e){} }
+}
+$("send").onclick=sendChat;
+$("msg").addEventListener("keydown",e=>{ if(e.key==="Enter") sendChat(); });
+</script>
+</body>
+</html>
